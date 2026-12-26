@@ -95,13 +95,11 @@
         <&sensor_rotation_right>,
         <&zip_xy_swap_mapper>,
         <&zip_xy_transform INPUT_TRANSFORM_X_INVERT>,
-        <&zip_temp_layer 3 5000>;
+        <&zip_temp_layer 1 1000>;
 };
 
+/* 押してもマウスレイヤーを抜けないキー:
+   8 10 = 戻る・進む / 24 25 26 = 左・中・右クリック / 28 40 = Shift・Ctrl(Ctrl+クリック用) */
 &zip_temp_layer {
-    excluded-positions = <
-        10
-        11
-        25
-    >;
+    excluded-positions = <8 10 24 25 26 28 40>;
 };

@@ -1,0 +1,5 @@
+config SHIELD_CHOCO_BALL_DUAL_LEFT
+    def_bool $(shields_list_contains,Choco_Ball_Dual_left)
+
+config SHIELD_CHOCO_BALL_DUAL_RIGHT
+    def_bool $(shields_list_contains,Choco_Ball_Dual_right)

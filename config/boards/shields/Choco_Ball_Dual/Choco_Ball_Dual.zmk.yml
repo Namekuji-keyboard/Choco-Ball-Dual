@@ -1,0 +1,8 @@
+file_format: "1"
+id: Choco_Ball_Dual
+name: Choco Ball Dual
+type: shield
+url: https://github.com/Namekuji-keyboard/Choco-Ball-Dual
+requires: [seeeduino_xiao_ble]
+features:
+  - keys

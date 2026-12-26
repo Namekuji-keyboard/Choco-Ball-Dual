@@ -1,0 +1,15 @@
+# 左（central）
+if SHIELD_CHOCO_BALL_DUAL_LEFT
+config ZMK_KEYBOARD_NAME
+    default "Choco Ball Dual"
+endif
+
+# 左右共通
+if SHIELD_CHOCO_BALL_DUAL_LEFT || SHIELD_CHOCO_BALL_DUAL_RIGHT
+config ZMK_SPLIT
+    default y
+config ZMK_POINTING
+    default y
+config SPI
+    default y
+endif

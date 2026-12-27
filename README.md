@@ -26,9 +26,3 @@
 
 `config/boards/shields/Choco_Ball_Dual/Choco_Ball_Dual_left.overlay` の `zip_x_scaler` と `zip_y_scaler` の `1 90` を変更します。
 数字を小さくすると速く(例: `1 60`)、大きくすると遅く(例: `1 120`)なります。
-
-## クレジット
-
-キー配列と設定の一部は [KobitoKey_QWERTY](https://github.com/juichi50iii/KobitoKey_QWERTY)(juichi50iii 氏)を元にしています。
-
-キーマップの考え方は [moNa2](https://github.com/sayu-hub/zmk-config-moNa2) と [roBa](https://github.com/kumamuk-git/zmk-config-roBa) を参考にしています。
